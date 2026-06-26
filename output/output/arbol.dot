@@ -1,0 +1,37 @@
+digraph G {
+  N0[label="|"];
+  N1[label="."];
+  N2[label="a"];
+  N1 -> N2;
+  N3[label="b"];
+  N1 -> N3;
+  N0 -> N1;
+  N4[label="."];
+  N5[label="."];
+  N6[label="."];
+  N7[label="."];
+  N8[label="."];
+  N9[label="."];
+  N10[label="a"];
+  N9 -> N10;
+  N11[label="b"];
+  N9 -> N11;
+  N8 -> N9;
+  N12[label="a"];
+  N8 -> N12;
+  N7 -> N8;
+  N13[label="a"];
+  N7 -> N13;
+  N6 -> N7;
+  N14[label="a"];
+  N6 -> N14;
+  N5 -> N6;
+  N15[label="b"];
+  N5 -> N15;
+  N4 -> N5;
+  N16[label="*"];
+  N17[label="b"];
+  N16 -> N17;
+  N4 -> N16;
+  N0 -> N4;
+}

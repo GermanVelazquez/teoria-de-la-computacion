@@ -1,0 +1,31 @@
+digraph {
+  inic[shape=point];
+  inic->D0;
+  D0[shape=circle];
+  D0 -> D1 [label="a"];
+  D0 -> D2 [label="b"];
+  D1[shape=circle];
+  D1 -> D2 [label="a"];
+  D1 -> D3 [label="b"];
+  D2[shape=circle];
+  D2 -> D2 [label="a"];
+  D2 -> D2 [label="b"];
+  D3[shape=doublecircle];
+  D3 -> D4 [label="a"];
+  D3 -> D2 [label="b"];
+  D4[shape=circle];
+  D4 -> D5 [label="a"];
+  D4 -> D2 [label="b"];
+  D5[shape=circle];
+  D5 -> D6 [label="a"];
+  D5 -> D2 [label="b"];
+  D6[shape=circle];
+  D6 -> D2 [label="a"];
+  D6 -> D7 [label="b"];
+  D7[shape=doublecircle];
+  D7 -> D2 [label="a"];
+  D7 -> D8 [label="b"];
+  D8[shape=doublecircle];
+  D8 -> D2 [label="a"];
+  D8 -> D8 [label="b"];
+}

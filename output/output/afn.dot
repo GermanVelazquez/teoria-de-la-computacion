@@ -1,0 +1,29 @@
+digraph {
+  inic[shape=point];
+  inic->q20;
+  q21[shape=doublecircle];
+  q20 -> q4 [label="E"];
+  q4 -> q5 [label="a"];
+  q5 -> q6 [label="E"];
+  q6 -> q7 [label="b"];
+  q7 -> q8 [label="E"];
+  q8 -> q9 [label="a"];
+  q9 -> q10 [label="E"];
+  q10 -> q11 [label="a"];
+  q11 -> q12 [label="E"];
+  q12 -> q13 [label="a"];
+  q13 -> q14 [label="E"];
+  q14 -> q15 [label="b"];
+  q15 -> q18 [label="E"];
+  q18 -> q19 [label="E"];
+  q19 -> q21 [label="E"];
+  q18 -> q16 [label="E"];
+  q16 -> q17 [label="b"];
+  q17 -> q19 [label="E"];
+  q17 -> q16 [label="E"];
+  q20 -> q0 [label="E"];
+  q0 -> q1 [label="a"];
+  q1 -> q2 [label="E"];
+  q2 -> q3 [label="b"];
+  q3 -> q21 [label="E"];
+}
